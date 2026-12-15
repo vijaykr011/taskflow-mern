@@ -1,0 +1,16 @@
+import { useState } from "react";
+// import './App.css'
+
+function App() {
+  useEffect(() => {
+    try {
+      const resData = await axios.get("http://localhost:3000/test");
+      console.log(resData);
+    } catch (error) {
+      console.log(error);
+    }
+  }, []);
+  return <></>;
+}
+
+export default App;
