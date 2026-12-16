@@ -8,10 +8,13 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
-history
 dist
 dist-ssr
 *.local
+
+# History folders
+.history/
+**/.history/
 
 # Editor directories and files
 .vscode/*
